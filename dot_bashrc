@@ -34,30 +34,8 @@ alias ls="ls -Al"
 alias la="ls -al"
 alias chedit="chezmoi edit --apply"
 
-# greetings
-
-fgreeting=(
-    ""
-)
-
-greeting=(
-    ""
-)
-
 # render greeting
 if command -v fastfetch &> /dev/null; then
     clear       # subjectively clear only if fastfetch is available
     fastfetch
-fi
-
-if [ $(cat /proc/uptime | awk '{print $1}' | cut -d. -f1) -lt 300 ]; then
-    echo
-    echo "${fgreeting[$((RANDOM % ${#fgreeting[@]}))]}"
-    echo
-    echo
-else
-    echo
-    echo "${greeting[$((RANDOM % ${#greeting[@]}))]}"
-    echo
-    echo
 fi
