@@ -27,6 +27,9 @@ if [ -s "$HOME/.nvm/nvm.sh" ]; then
     [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 fi
 
+# default ponytail to ultra
+export PONYTAIL_DEFAULT_MODE="ultra"
+
 # set up editor
 export EDITOR="zed --wait"
 alias edit="$EDITOR"
