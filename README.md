@@ -17,3 +17,14 @@ This repository is mirrored to my personal forge. In theory, `chezmoi` can set i
 ```bash
 chezmoi init --apply https://git.skibidi.ong/ZIMA/dotfiles.git
 ```
+
+### Personal one-liner
+
+This installs everything, including `nvm`.
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
+NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew install chezmoi
+chezmoi init --apply yeenbean
+```
